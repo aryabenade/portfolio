@@ -1,25 +1,24 @@
 import React from 'react'
 
 const HomePage = () => {
+
+  const skills=["HTML","CSS","Javascript","React","Node.js","Tailwind","MongoDB","Express"]
+
   return (
-    <div className="bg-gray-300 min-h-screen flex items-center justify-center">
-      <div className="bg-white shadow-lg rounded-lg p-8 max-w-2xl w-full">
-        <h1 className="text-4xl font-bold text-center text-gray-800 mb-4">Arya Benade</h1>
-        <p className="text-center text-gray-600 mb-2">Full Stack Developer</p>
-        <p className="text-center text-gray-600 mb-4">
+    <div className="bg-gray-200 font-mono min-h-screen flex items-center justify-center">
+      <div className="bg-orange-500 border-3 shadow-lg rounded-lg p-8 max-w-3xl w-full">
+        <h1 className="text-4xl font-bold text-center text-white mb-4">Arya Benade</h1>
+        <p className="text-center text-xl  text-white mb-2 font-bold">Full Stack Developer</p>
+        <p className="text-center text-xl text-white mb-4 font-bold">
           Currently working as a Frontend Developer Intern at CareerMux
         </p>
-        <div className="text-gray-700">
-          <h2 className="font-semibold mb-2">Skills:</h2>
-          <ul className="list-disc list-inside space-y-1">
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JavaScript</li>
-            <li>React</li>
-            <li>Node.js</li>
-            <li>Tailwind</li>
-            <li>MongoDB</li>
-            <li>Express</li>
+        <div className="text-white">
+          <h2 className="font-bold text-xl mb-2">Skills:</h2>
+          <ul className="flex justify-around gap-4 list-inside ">
+           {skills.map((skill,index)=>(
+            <li key={index}
+            className='font-bold border-2 border-yellow-300 rounded-2xl p-2'>{skill}</li>
+           ))}
           </ul>
         </div>
       </div>
